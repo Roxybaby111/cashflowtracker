@@ -1,0 +1,12 @@
+# Ignore config secrets
+config/db.php
+
+# Ignore environment files
+.env
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+
+# Ignore vendor if added later
+/vendor/

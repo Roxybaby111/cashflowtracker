@@ -1,0 +1,163 @@
+body{
+    margin: 0; padding: 0; font-family: Arial, back Helvetica, sans-serif; background-color: lab(93.7% 1.34 0.46); color: brown; line-height: 1.6;
+
+}
+
+#header{
+    background: linear-gradient(to right, #82bde4, #2980b9); color: #fff; padding: 15px; text-align: center; font-size: 1.6rem; border-bottom: 5px solid #384650;position: relative; letter-spacing: 1px;  
+}
+
+.logout-btn{
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.logout-btn:hover{
+    text-decoration: underline;
+}
+
+
+#dashboard{
+    display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; padding: 20px; gap: 20px; max-width: 1220px; margin:0 auto;
+}
+
+.determine{
+    border-radius: 8px; padding: 20px ; text-align: center; flex:1; max-width: 300px; color: #e9b7b7; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease-in-out; display: flex; flex-direction: column; align-items: center;
+
+
+}
+
+.determine:hover{transform: scale(1.05);}
+.determine i{ font-size: 50px; margin-bottom: 10px;}
+#cashin{
+    background:linear-gradient(to right, rgb(245, 142, 159), rgb(214, 26, 57));
+}
+#cashin i{color:rgb(214, 26, 57);}
+
+#Drains{
+    background: linear-gradient(to right, rgb(241, 140, 241), rgb(170, 49, 170)
+    
+    );
+}
+#Drains i{color: rgb(170, 49, 170);}
+
+#Estimate{
+    background: linear-gradient(to right, rgb(206, 92, 92));
+}
+#Estimate i{ color:rgb(175, 46, 46);}
+
+#clicks{ margin-top: 30px; display: flex; justify-content: center;}
+.button{ padding: 15px 30px; background-color: brown; color: wheat; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; transition: background-color 0.3s ease;}
+
+.button:hover{background: rgb(219, 111, 111);}
+
+#searchbox{
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#searchbox input{
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #c7c2c2;
+    width: 200px
+}
+
+#searchbox button{
+    padding:10px 15px ;
+    border: none;
+    background: brown;
+    color: white;
+    cursor: pointer;
+}
+
+ #fillme{ margin-top: 30px; border-collapse: collapse; width: 100%; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);}
+
+ #fillme th,
+ #fillme td{border: none; padding: 15px; text-align: left;}
+
+ #fillme th{background-color: #7f8c8d; color: #fff; font-size: 18px; padding: 15px;}
+ #fillme td{background: #fff; color: #333; border-bottom: 1px solid #c7c2c2; transition: background-color 0.3s ease;}
+
+ #fillme tr:hover td{background: #afa7a7;}
+
+ .receive, .spend{
+    display: inline-block; padding: 5px 10px; border-radius: 10px;
+    color: #fff;
+ }
+
+ .receive{background-color: #333;}
+ .spend{ background-color: plum;}
+
+ .deleteediticon{ cursor: pointer;}
+ .deleteediticon .deletebtn{ background-color:rgb(226, 34, 34); color: #fff; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease;}
+ .deleteediticon .deletebtn:hover{background-color: rgb(247, 130, 130);}
+ .deleteediticon .deditbtn{ background-color:  rgb(79,79,235); color: #fff; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease;}
+ .deleteediticon .deditbtn:hover{background:  rgb(146,146,236);}
+
+ .deleteediticon i{font-size: 18px; margin-right: 5px;}
+
+ 
+ 
+
+
+
+
+#addflowquestions{display: none; position: fixed; top: 50%; left: 50%; background-color: #fff;
+padding: 30px;
+border-radius: 10px; box-shadow: 0 8px 16px rgba(0, 0, 0.2);
+height: 68%;   
+color: #5e5959; max-width: 400px; width: 100%; transform: translate(-50%, -50%);z-index: 2;}
+
+#newname {
+    font-size: 27px; font-weight: bold; color: #5e5959; margin-bottom: 20px; text-align: center; border-bottom: 1px solid #bdc3c7;
+
+}
+
+.options{
+    margin-bottom: 20px;
+}
+.options label{
+    display: block; font-size: 17px; color: #1f1e1e; margin-bottom: 11px;
+}
+
+.options input, .options select {
+    width: 98%;
+    padding: 15px;
+    border: 1px solid #f0e7e7;
+    border-radius: 9px;
+    outline: none;
+    font-size: 16px;
+    background-color: whitesmoke;
+    box-sizing: border-box;
+}
+
+.options button{
+    width: 98%; 
+    padding: 15px;
+    color: #fff;
+    
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    /* transition: background-color 0.3s ease; */
+
+}
+
+/* .options button :hover{
+    background: brown;
+} */
+
+.controlpanel{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
